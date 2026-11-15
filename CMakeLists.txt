@@ -36,14 +36,24 @@ else()
 endif()
 
 set(CMAKE_CXX_COMPILER ${HOST}-g++)
+set(CMAKE_C_COMPILER ${HOST}-gcc)
 set(CMAKE_RC_COMPILER  ${HOST}-windres)
+
+
+# Set a CACHE variable - make it overridable via command line.
+set(CMAKE_CXX_STANDARD 20 CACHE STRING "The target C++ standard. wxMaxima requires C++20 or higher.")
+if(CMAKE_CXX_STANDARD LESS 20)
+    message(FATAL_ERROR "At least C++20 is required to build wxMaxima.")
+endif()
+
 cmake_minimum_required(VERSION 3.16)
 project(wxmaxima
         DESCRIPTION "wxMaxima is a document based interface for the computer algebra system Maxima."
         HOMEPAGE_URL "https://wxmaxima-developers.github.io/wxmaxima/"
         VERSION 26.06.1
-        LANGUAGES CXX
 )
+
+
 
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -pedantic -Wextra")
 set(wxWidgets_ROOT_DIR "${CMAKE_BINARY_DIR}/wxwidgets/wxwidgets-prefix/src/wxwidgets-build")
@@ -89,6 +99,11 @@ if (${CMAKE_VERSION} VERSION_GREATER_EQUAL 3.24)
 endif()
 
 include(ExternalProject)
+
+# the MSWEBVIEW version is needed for the subdirectory mswebview and wxwidgets - set it here.
+set(MSWEBVIEWVERSION "1.0.4314.35")
+set(MSWEBVIEW_MD5 "88658ecbd022c71906430fb269eacd52")
+add_subdirectory("mswebview/")
 
 
 add_subdirectory("wxwidgets")

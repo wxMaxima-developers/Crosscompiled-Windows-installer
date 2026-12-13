@@ -31,7 +31,7 @@ externalproject_add(mswebview
 
 # Install MsWebview DLL
 if(BUILD_64BIT)
-    install(FILES "${CMAKE_BINARY_DIR}/wxwidgets/wxwidgets-prefix/src/wxwidgets/3rdparty/webview2/build/native/x64/WebView2Loader.dll" DESTINATION bin COMPONENT wxMaxima)
+    install(FILES "${CMAKE_BINARY_DIR}/wxwidgets/wxwidgets-prefix/src/wxwidgets/3rdparty/webview2/build/native/x64/WebView2Loader.dll" DESTINATION bin)
 else()
-    install(FILES "${CMAKE_BINARY_DIR}/wxwidgets/wxwidgets-prefix/src/wxwidgets/3rdparty/webview2/build/native/x86/WebView2Loader.dll" DESTINATION bin COMPONENT wxMaxima)
+    install(FILES "${CMAKE_BINARY_DIR}/wxwidgets/wxwidgets-prefix/src/wxwidgets/3rdparty/webview2/build/native/x86/WebView2Loader.dll" DESTINATION bin)
 endif()

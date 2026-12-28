@@ -9,8 +9,8 @@
 # If no further patches are needed, you should get a
 # updated setup-file automatically.
 
-set(FRIBIDI_VERSION "1.0.16")
-set(FRIBIDI_MD5 "333ad150991097a627755b752b87f9ff")
+set(FRIBIDI_VERSION "1.0.18")
+set(FRIBIDI_MD5 "7df3afde2eeec4c7186f4d0798c82767")
 set(FRIBIDI_URL "https://github.com/fribidi/fribidi/releases/download/v${FRIBIDI_VERSION}/fribidi-${FRIBIDI_VERSION}.tar.xz")
 
 externalproject_add(fribidi

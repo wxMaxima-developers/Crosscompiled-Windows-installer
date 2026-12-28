@@ -22,8 +22,8 @@ if(BUILD_WXMAXIMA_GIT)
     set(WXMAXIMA_URL "https://github.com/wxMaxima-developers/wxmaxima/archive/${WXMAXIMA_GIT_HASH}.zip")
     set(WXMAXIMA_MD5 "")
 else()
-    set(WXMAXIMAVERSION "26.12.0")
-    set(WXMAXIMA_MD5 "16fbe6f3f8a36d4a81497c310d0c3e9d")
+    set(WXMAXIMAVERSION "26.12.2")
+    set(WXMAXIMA_MD5 "684df9e0d64a036266c1bd9491eae873")
     set(WXMAXIMA_URL "https://github.com/wxmaxima-developers/wxmaxima/archive/Version-${WXMAXIMAVERSION}.tar.gz")
 endif()
 
@@ -101,8 +101,8 @@ endif()
 include(ExternalProject)
 
 # the MSWEBVIEW version is needed for the subdirectory mswebview and wxwidgets - set it here.
-set(MSWEBVIEWVERSION "1.0.4370.26")
-set(MSWEBVIEW_MD5 "19697e74abf3accb42a5adf136127f5c")
+set(MSWEBVIEWVERSION "1.0.4402.50")
+set(MSWEBVIEW_MD5 "77ef87007316e0d830dff750467e59d1")
 add_subdirectory("mswebview/")
 
 

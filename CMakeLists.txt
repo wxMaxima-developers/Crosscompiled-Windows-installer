@@ -101,8 +101,8 @@ endif()
 include(ExternalProject)
 
 # the MSWEBVIEW version is needed for the subdirectory mswebview and wxwidgets - set it here.
-set(MSWEBVIEWVERSION "1.0.4402.50")
-set(MSWEBVIEW_MD5 "77ef87007316e0d830dff750467e59d1")
+set(MSWEBVIEWVERSION "1.0.4443.33")
+set(MSWEBVIEW_MD5 "961c228b25e83b77698742d82097f171")
 add_subdirectory("mswebview/")
 
 

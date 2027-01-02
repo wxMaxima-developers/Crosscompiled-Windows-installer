@@ -4,6 +4,8 @@
 # This is free software: you are free to change and redistribute it.
 # There is NO WARRANTY, to the extent permitted by law.
 
+cmake_minimum_required(VERSION 4.2)
+
 set(CMAKE_SYSTEM_NAME Windows)
 
 # An installer version, which is appended after the version to the installer name, e.g.
@@ -50,7 +52,7 @@ cmake_minimum_required(VERSION 3.16)
 project(wxmaxima
         DESCRIPTION "wxMaxima is a document based interface for the computer algebra system Maxima."
         HOMEPAGE_URL "https://wxmaxima-developers.github.io/wxmaxima/"
-        VERSION 26.06.1
+        VERSION 26.12.02
 )
 
 
